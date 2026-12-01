@@ -131,6 +131,12 @@
    2041.65,
    2591.2,
    2534.87
+  ],
+  [
+   "2026-11-30",
+   2116.85,
+   2607.56,
+   2562.75
   ]
  ],
  "bench_start": {
@@ -142,7 +148,7 @@
    "shares": 2,
    "cost_basis": 413.38,
    "entry_date": "2026-10-30",
-   "last": 346.0,
+   "last": 350.8699951171875,
    "name": "Analog Devices, Inc.",
    "sector": "Technology"
   },
@@ -150,7 +156,7 @@
    "shares": 1,
    "cost_basis": 878.47,
    "entry_date": "2026-10-30",
-   "last": 646.9500122070312,
+   "last": 690.4600219726562,
    "name": "Micron Technology, Inc.",
    "sector": "Technology"
   },
@@ -158,7 +164,7 @@
    "shares": 5,
    "cost_basis": 196.69,
    "entry_date": "2026-10-30",
-   "last": 140.5399932861328,
+   "last": 144.92999267578125,
    "name": "Marvell Technology, Inc.",
    "sector": "Technology"
   }
