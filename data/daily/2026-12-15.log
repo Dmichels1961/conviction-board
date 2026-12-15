@@ -1,8 +1,8 @@
-holdings BAI: 41 rows, 84.9% of weight, as of 2026-12-11
+holdings BAI: 41 rows, 83.8% of weight, as of 2026-12-14
 holdings ILDR: 71 rows, 96.6% of weight, as of 2026-12-15
-holdings CGGR: 95 rows, 98.1% of weight, as of 2026-12-11
-holdings CGUS: 69 rows, 99.9% of weight, as of 2026-12-11
-holdings CGDV: 61 rows, 99.9% of weight, as of 2026-12-11
+holdings CGGR: 96 rows, 99.5% of weight, as of 2026-12-14
+holdings CGUS: 70 rows, 100.3% of weight, as of 2026-12-14
+holdings CGDV: 63 rows, 99.4% of weight, as of 2026-12-14
 holdings AGTHX: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings TCHP: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings TGRW: FAILED (HTTP Error 400: Bad Request); keeping previous list
@@ -13,11 +13,11 @@ holdings FDGRX: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings FFLG: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings JGRO: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings HFGO: FAILED (HTTP Error 400: Bad Request); keeping previous list
-holdings FDG: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FDG: FAILED (HTTP Error 504: Gateway Time-out); keeping previous list
 holdings POGRX: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings ATFV: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings ANCFX: FAILED (HTTP Error 400: Bad Request); keeping previous list
-holdings MFSV: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings MFSV: FAILED (HTTP Error 504: Gateway Time-out); keeping previous list
 holdings TDVG: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings OAKM: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings RFNGX: FAILED (HTTP Error 400: Bad Request); keeping previous list
@@ -38,11 +38,11 @@ holdings ARKX: 28 rows, 95.6% of weight, as of 2026-12-15
 holdings GTEK: FAILED (HTTP Error 400: Bad Request); keeping previous list
 holdings ARKK: 39 rows, 93.2% of weight, as of 2026-12-15
 holdings ARKG: 33 rows, 97.9% of weight, as of 2026-12-15
-holdings CGGO: 95 rows, 94.6% of weight, as of 2026-12-11
-holdings CGCV: 74 rows, 99.8% of weight, as of 2026-12-11
-holdings CGDG: 92 rows, 92.0% of weight, as of 2026-12-11
-holdings CGMM: 117 rows, 99.9% of weight, as of 2026-12-11
-holdings CGBL: 78 rows, 99.9% of weight, as of 2026-12-11
+holdings CGGO: 95 rows, 94.4% of weight, as of 2026-12-14
+holdings CGCV: 74 rows, 101.0% of weight, as of 2026-12-14
+holdings CGDG: 92 rows, 92.8% of weight, as of 2026-12-14
+holdings CGMM: 117 rows, 101.1% of weight, as of 2026-12-14
+holdings CGBL: 78 rows, 100.9% of weight, as of 2026-12-14
 holdings JPSV: 115 rows, 100.0% of weight, as of 2026-12-15
 funds in the overlap analysis: 46 (17 on daily issuer files)
 benchmarks refreshed: SPY, IWF, IWD, IWN, IWO, IWM, IWR, IWS, SOXX, IYW, IBB, ITA, IYF
@@ -51,9 +51,9 @@ regime: credit spreads try failed (The read operation timed out)
 regime: credit spreads try failed (The read operation timed out)
 regime: credit spreads try failed (The read operation timed out)
 regime: credit spreads from FRED FAILED (FRED did not answer after 3 tries); using high-yield vs Treasury bond prices instead
-market regime: STRESS ({'asof': '2026-12-15', 'spy': 697.43, 'spy_200d': 733.32, 'spy_below_200d': True, 'credit_proxy': 'HYG/IEF', 'hy_vs_tsy_3m': -0.0374, 'spreads_widening': True, 'risk_off': True})
+market regime: STRESS ({'asof': '2026-12-15', 'spy': 695.86, 'spy_200d': 733.4, 'spy_below_200d': True, 'credit_proxy': 'HYG/IEF', 'hy_vs_tsy_3m': -0.0391, 'spreads_widening': True, 'risk_off': True})
 AI capex gauge: $475.8bn trailing 12 months, 1.008 year on year
-prices: updated 682 names
+prices: updated 683 names
 consensus ADTTF: 'current'
 consensus ASMXF: 'current'
 consensus BESVF: 'current'
@@ -67,45 +67,44 @@ consensus SMDS: 'current'
 consensus SSNLF: 'current'
 consensus UCBJF: 'current'
 consensus ZLDPF: 'current'
-consensus: 1406 rows for 741 names; history spans 32 days
-revisions: 708 names (707 from our own history); consensus growth: 703 names
-earnings (Yahoo): 43 names refreshed, 0 failed, 43 due of 741
-market reaction to reports: 697 names
-short interest / beta / P/E (Yahoo): 420 names refreshed
+consensus: 1408 rows for 742 names; history spans 32 days
+revisions: 709 names (707 from our own history); consensus growth: 704 names
+earnings (Yahoo): 3 names refreshed, 0 failed, 3 due of 742
+market reaction to reports: 698 names
+short interest / beta / P/E (Yahoo): 322 names refreshed
 sec ATZAF: HTTP Error 404: Not Found
 sec BYDDF: HTTP Error 404: Not Found
 sec GDERF: HTTP Error 404: Not Found
 sec KATJF: HTTP Error 404: Not Found
 sec KXHCF: HTTP Error 404: Not Found
 sec ZLDPF: HTTP Error 404: Not Found
-SEC fundamentals: 179 names refreshed, 34 not SEC filers
-form4 BAP: HTTP Error 504: Gateway Time-out
-insiders (SEC Form 4): 139 names checked today, 741 covered, 72 with open-market buying
-ivol: 698 names
-resmom: 690 names
+SEC fundamentals: 1 names refreshed, 34 not SEC filers
+form4 RMBS: HTTP Error 504: Gateway Time-out
+insiders (SEC Form 4): 139 names checked today, 742 covered, 72 with open-market buying
+ivol: 699 names
+resmom: 691 names
 customer_mom: 32 names
-options skew (Yahoo): 147 names refreshed
-filing text similarity (SEC): 6 new comparisons
-coverage of 741 candidates (has value / updated within 7 days):
-  momentum: 683 / 683
-  EPS growth: 703 / 702
-  revisions: 702 / 702
-  sales growth: 703 / 702
-  surprises: 698 / 741
-  reaction: 698 / 698
-  short interest: 679 / 741
-  beta: 665 / 741
-  gross profitability: 404 / 701
-  accruals: 661 / 701
-  asset growth: 669 / 701
-  net issuance: 577 / 701
-  insider buying: 741 / 741
-ranked 408 names; top 10: MRVL, SPCX, NET, AVGO, MRNA, FLEX, TSM, ANET, TEM, BE
+options skew (Yahoo): 162 names refreshed
+filing text similarity (SEC): 3 new comparisons
+coverage of 742 candidates (has value / updated within 7 days):
+  momentum: 684 / 684
+  EPS growth: 704 / 703
+  revisions: 703 / 703
+  sales growth: 704 / 703
+  surprises: 699 / 742
+  reaction: 699 / 699
+  short interest: 680 / 742
+  beta: 667 / 742
+  gross profitability: 404 / 702
+  accruals: 662 / 702
+  asset growth: 670 / 702
+  net issuance: 578 / 702
+  insider buying: 742 / 742
+ranked 407 names; top 10: MRVL, NET, AVGO, TSM, MRNA, SPCX, ANET, FLEX, BE, TEM
 point-in-time backtest: 83 months; out of sample 0.0136 per month vs pool, t = 1.19
-paper portfolio: $2,131 (-20.7%); S&P 2481.3 QQQ 2460.15; next rebalance none (manual)
-emerging winners: 662 names with 3+ signals; top 5: LSCC, RKLB, SITM, NKTR, LITE
-side door calendar: 2 days read, 0 failed, 5150 reports on file
-side door: 42 names reported a 10%+ beat in the last 30 days and are held by 0-1 funds
-side door: enriched 1 names from Yahoo
+paper portfolio: $2,184 (-18.8%); S&P 2471.85 QQQ 2467.55; next rebalance none (manual)
+emerging winners: 663 names with 3+ signals; top 5: LSCC, RKLB, RVMD, SITM, NKTR
+side door calendar: 2 days read, 0 failed, 5158 reports on file
+side door: 41 names reported a 10%+ beat in the last 30 days and are held by 0-1 funds
 side door: top 5 SAIC, PD, VSTS, POWL, EMBC; live record 112 measured entries
-track record: 9 boards tracked; concentration: 6.9 effective bets, avg correlation 0.234
+track record: 10 boards tracked; concentration: 6.5 effective bets, avg correlation 0.254
