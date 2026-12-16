@@ -1,0 +1,110 @@
+holdings BAI: 41 rows, 83.8% of weight, as of 2026-12-14
+holdings ILDR: 71 rows, 96.6% of weight, as of 2026-12-16
+holdings CGGR: 96 rows, 99.5% of weight, as of 2026-12-14
+holdings CGUS: 70 rows, 100.3% of weight, as of 2026-12-14
+holdings CGDV: 63 rows, 99.4% of weight, as of 2026-12-14
+holdings AGTHX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings TCHP: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings TGRW: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings TCAF: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FBCG: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FCNTX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FDGRX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FFLG: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings JGRO: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings HFGO: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FDG: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings POGRX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings ATFV: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings ANCFX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings MFSV: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings TDVG: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings OAKM: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings RFNGX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings RICGX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FCLKX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings NESNX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FDTX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FSPTX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FSELX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings PRSCX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings SLMCX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FBIOX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings FIDSX: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings ARKW: 35 rows, 91.4% of weight, as of 2026-12-16
+holdings ARKQ: 36 rows, 99.9% of weight, as of 2026-12-16
+holdings ARKF: 33 rows, 89.7% of weight, as of 2026-12-16
+holdings ARKX: 28 rows, 95.6% of weight, as of 2026-12-16
+holdings GTEK: FAILED (HTTP Error 400: Bad Request); keeping previous list
+holdings ARKK: 40 rows, 93.2% of weight, as of 2026-12-16
+holdings ARKG: 33 rows, 98.1% of weight, as of 2026-12-16
+holdings CGGO: 95 rows, 94.4% of weight, as of 2026-12-14
+holdings CGCV: 74 rows, 101.0% of weight, as of 2026-12-14
+holdings CGDG: 92 rows, 92.8% of weight, as of 2026-12-14
+holdings CGMM: 117 rows, 101.1% of weight, as of 2026-12-14
+holdings CGBL: 78 rows, 100.9% of weight, as of 2026-12-14
+holdings JPSV: 115 rows, 96.7% of weight, as of 2026-12-16
+funds in the overlap analysis: 46 (17 on daily issuer files)
+benchmarks refreshed: SPY, IWF, IWD, IWN, IWO, IWM, IWR, IWS, SOXX, IYW, IBB, ITA, IYF
+fund returns (Yahoo): 56 funds and benchmarks
+regime: credit spreads try failed (The read operation timed out)
+regime: credit spreads try failed (The read operation timed out)
+regime: credit spreads try failed (The read operation timed out)
+regime: credit spreads from FRED FAILED (FRED did not answer after 3 tries); using high-yield vs Treasury bond prices instead
+market regime: STRESS ({'asof': '2026-12-16', 'spy': 697.43, 'spy_200d': 733.32, 'spy_below_200d': True, 'credit_proxy': 'HYG/IEF', 'hy_vs_tsy_3m': -0.0374, 'spreads_widening': True, 'risk_off': True})
+AI capex gauge: $494.6bn trailing 12 months, 1.018 year on year
+prices: updated 683 names
+consensus ADTTF: 'current'
+consensus ASMXF: 'current'
+consensus BESVF: 'current'
+consensus BME: 'current'
+consensus GDERF: 'current'
+consensus IDRSF: 'current'
+consensus KXHCF: 'current'
+consensus MHVYF: 'current'
+consensus RYCEF: 'current'
+consensus SMDS: 'current'
+consensus SSNLF: 'current'
+consensus UCBJF: 'current'
+consensus ZLDPF: 'current'
+consensus: 1408 rows for 742 names; history spans 33 days
+revisions: 709 names (707 from our own history); consensus growth: 704 names
+earnings (Yahoo): 147 names refreshed, 0 failed, 147 due of 742
+market reaction to reports: 698 names
+short interest / beta / P/E (Yahoo): 0 names refreshed
+sec ATZAF: HTTP Error 404: Not Found
+sec BYDDF: HTTP Error 404: Not Found
+sec GDERF: HTTP Error 404: Not Found
+sec KATJF: HTTP Error 404: Not Found
+sec KXHCF: HTTP Error 404: Not Found
+sec ZLDPF: HTTP Error 404: Not Found
+SEC fundamentals: 2 names refreshed, 34 not SEC filers
+insiders (SEC Form 4): 140 names checked today, 742 covered, 73 with open-market buying
+ivol: 699 names
+resmom: 691 names
+customer_mom: 0 names
+options skew (Yahoo): 156 names refreshed
+filing text similarity (SEC): 0 new comparisons
+coverage of 742 candidates (has value / updated within 7 days):
+  momentum: 684 / 684
+  EPS growth: 704 / 703
+  revisions: 703 / 703
+  sales growth: 704 / 703
+  surprises: 699 / 742
+  reaction: 699 / 699
+  short interest: 680 / 742
+  beta: 667 / 742
+  gross profitability: 404 / 702
+  accruals: 662 / 702
+  asset growth: 670 / 702
+  net issuance: 578 / 702
+  insider buying: 742 / 742
+ranked 408 names; top 10: NET, MRVL, FLEX, MRNA, TEM, BE, TSM, ANET, SPCX, AVGO
+point-in-time backtest: 83 months; out of sample 0.0137 per month vs pool, t = 1.19
+paper portfolio: $2,131 (-20.7%); S&P 2481.3 QQQ 2460.15; next rebalance none (manual)
+emerging winners: 663 names with 3+ signals; top 5: LSCC, RKLB, RVMD, SITM, NKTR
+side door calendar: 3 days read, 0 failed, 5180 reports on file
+side door: 42 names reported a 10%+ beat in the last 30 days and are held by 0-1 funds
+side door: enriched 6 names from Yahoo
+side door: top 5 SAIC, PD, VSTS, POWL, WLTH; live record 123 measured entries
+track record: 10 boards tracked; concentration: 6.3 effective bets, avg correlation 0.264
